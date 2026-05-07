@@ -1,10 +1,10 @@
 # Arduino Programming Course & Projects / Arduino Programlama Kursu ve Projeleri
 
-🇬🇧 **English** | 🇹🇷 **Türkçe**
+ **English** |  **Türkçe**
 
 ---
 
-## 🇬🇧 English
+##  English
 
 Welcome to the **Arduino Programming Course** repository! This repository serves as a comprehensive, step-by-step archive of embedded system projects using Arduino, starting from basic electronics concepts and advancing to complex hardware integrations.
 
@@ -27,7 +27,7 @@ This repository will be continuously updated with more advanced mechatronic syst
 
 ---
 
-## 🇹🇷 Türkçe
+##  Türkçe
 
 **Arduino Programlama Kursu** deposuna hoş geldiniz! Bu repo, temel elektronik kavramlarından başlayıp karmaşık donanım entegrasyonlarına kadar uzanan, adım adım ilerleyen kapsamlı bir Arduino gömülü sistem projeleri arşividir.
 
